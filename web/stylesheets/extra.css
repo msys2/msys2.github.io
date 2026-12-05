@@ -201,3 +201,8 @@ body {
     user-select: none;
 }
 
+/* leave the console prompt out of the code copy button's text */
+.highlight code[data-md-copying] .gp {
+    display: none;
+}
+
