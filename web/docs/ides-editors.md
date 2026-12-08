@@ -102,11 +102,16 @@ Starting with v0.198.x, Zed uses DirectX GUI backend (Gram uses it from initial 
 highly recommended to install AMD AGS library to get fully featured support.
 You may install it with this command:
 
-```bash
-# for zed
-wcurl --output "$MINGW_PREFIX/lib/zed/amd_ags_x64.dll" https://github.com/GPUOpen-LibrariesAndSDKs/AGS_SDK/raw/v$VERSION/ags_lib/lib/amd_ags_x64.dll
-# for gram
-wcurl --output "$MINGW_PREFIX/lib/gram/amd_ags_x64.dll" https://github.com/GPUOpen-LibrariesAndSDKs/AGS_SDK/raw/v$VERSION/ags_lib/lib/amd_ags_x64.dll
-```
+- For Zed
 
-$VERSION can be got from post upgrade message or from [upstream source](https://github.com/search?q=repo%3Azed-industries%2Fzed+DownloadAMDGpuServices&type=code)
+  ```console
+  $ wcurl --output "$MINGW_PREFIX/lib/zed/amd_ags_x64.dll" https://github.com/GPUOpen-LibrariesAndSDKs/AGS_SDK/raw/v$VERSION/ags_lib/lib/amd_ags_x64.dll
+  ```
+
+- For Gram
+
+  ```console
+  $ wcurl --output "$MINGW_PREFIX/lib/gram/amd_ags_x64.dll" https://github.com/GPUOpen-LibrariesAndSDKs/AGS_SDK/raw/v$VERSION/ags_lib/lib/amd_ags_x64.dll
+  ```
+
+$VERSION can be got from post upgrade message or from [Zed source](https://github.com/search?q=repo%3Azed-industries%2Fzed+DownloadAMDGpuServices&type=code)
