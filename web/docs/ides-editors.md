@@ -77,7 +77,7 @@ opened file. This is an example given for UCRT64 environment.
     "shell": {
       "with_arguments": {
         "title_override": "MSYS2 UCRT64 Shell",
-        "program": "powershell.exe",
+        "program": "cmd.exe",
         "args": ["/c", "C:\\msys64\\msys2_shell.cmd", "-defterm", "-here", "-no-start", "-ucrt64"],
       },
     },
@@ -87,14 +87,31 @@ opened file. This is an example given for UCRT64 environment.
 
 Now UCRT64 shell will be opened if you press Ctrl + ~.
 
+You can use `powershell.exe` instead of `cmd.exe`.
+
+### Gram
+
+Gram is a fork of Zed without AI support and no webrtc runtime. For more
+information you may read [Gram's manifest](https://gram-editor.com/docs/mission.html).
+To start the editor from terminal, launch `gram` CLI. For configuration step see
+"Zed" section. For now only `cmd.exe` works (see [upstream issue](https://codeberg.org/GramEditor/gram/issues/683)).
+
 ### AMD GPU support
 
-Starting with v0.198.x, Zed uses DirectX GUI backend. For AMD GPUs users it's
+Starting with v0.198.x, Zed uses DirectX GUI backend (Gram uses it from initial release). For AMD GPUs users it's
 highly recommended to install AMD AGS library to get fully featured support.
 You may install it with this command:
 
-```bash
-wcurl --output "$MINGW_PREFIX/lib/zed/amd_ags_x64.dll" https://github.com/GPUOpen-LibrariesAndSDKs/AGS_SDK/raw/v$VERSION/ags_lib/lib/amd_ags_x64.dll
-```
+- For Zed
 
-$VERSION can be got from post upgrade message or from [upstream source](https://github.com/search?q=repo%3Azed-industries%2Fzed+DownloadAMDGpuServices&type=code)
+  ```console
+  $ wcurl --output "$MINGW_PREFIX/lib/zed/amd_ags_x64.dll" https://github.com/GPUOpen-LibrariesAndSDKs/AGS_SDK/raw/v$VERSION/ags_lib/lib/amd_ags_x64.dll
+  ```
+
+- For Gram
+
+  ```console
+  $ wcurl --output "$MINGW_PREFIX/lib/gram/amd_ags_x64.dll" https://github.com/GPUOpen-LibrariesAndSDKs/AGS_SDK/raw/v$VERSION/ags_lib/lib/amd_ags_x64.dll
+  ```
+
+$VERSION can be got from post upgrade message or from [Zed source](https://github.com/search?q=repo%3Azed-industries%2Fzed+DownloadAMDGpuServices&type=code)
