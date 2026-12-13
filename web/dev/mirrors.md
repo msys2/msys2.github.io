@@ -48,6 +48,7 @@ support (\*), HTTPS support, synced at least once per day from the primary serve
 | mirrors.qlu.edu.cn | [HTTPS](https://mirrors.qlu.edu.cn/msys2/) \| [RSYNC](rsync://mirrors.qlu.edu.cn/msys2/) | [issue](https://github.com/msys2/msys2.github.io/issues/422) |
 | mirror.download.org | [HTTPS](https://mirror.download.org/msys2/) \| [RSYNC](rsync://mirror.download.org/msys2/) | [issue](https://github.com/msys2/msys2.github.io/issues/454) |
 | msys2-mirror.crueter.xyz | [HTTPS](https://msys2-mirror.crueter.xyz/) \| [RSYNC](rsync://62.83.11.124/msys2/) | [issue](https://github.com/msys2/msys2.github.io/issues/445) |
+| mirror.freedif.org | [HTTPS](https://mirror.freedif.org/msys2/) \| [RSYNC](rsync://mirror.freedif.org/msys2/) | [issue](https://github.com/msys2/msys2.github.io/issues/459) |
 
 (\*) rsync is required by [mirrorbits](https://github.com/etix/mirrorbits), which we use to auto-redirect users to a local mirror via [mirror.msys2.org](https://mirror.msys2.org)
 
