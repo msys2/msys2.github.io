@@ -4,7 +4,6 @@ docs_dir: web/
 theme:
     font: false
     name: material
-    variant: classic
     logo: 'logo.svg'
     favicon: 'favicon.ico'
     palette:
