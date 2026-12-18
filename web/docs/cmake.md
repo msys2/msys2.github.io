@@ -47,3 +47,18 @@ for those three alternatives.
 
 For building projects with CMake in MSYS2 in Github Actions, see the
 [CMake Example](https://github.com/msys2/setup-msys2/blob/master/examples/cmake.yml).
+
+## Differences Compared to Upstream CMake
+
+We have made some adjustments to the default behavior of CMake, to improve the
+out-of-the-box experience when building projects in MSYS2:
+
+* The default generator is set to `Ninja`. Upstream by default looks for Visual
+  Studio and then falls back to `NMake Makefiles`, which are not typically
+  available in MSYS2. You can change this by explicitly specifying a different
+  generator with the `-G` option, e.g. `-G "Visual Studio 17 2022"`.
+
+* `Python_FIND_REGISTRY` for `FindPython` defaults to `NEVER` instead of `FIRST`
+  i.e. it will prefer the Python installation found in MSYS2 PATH over any
+  registry entries pointing to external Python installations. You can revert
+  this by passing `-DPython_FIND_REGISTRY=FIRST` to CMake.
